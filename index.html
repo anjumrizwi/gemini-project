@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Countdown</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation">
+        <!-- Animated background particles/gradient will be handled here by CSS/JS -->
+    </div>
+
+    <div class="container">
+        <h1 class="title">EVENT START IN</h1>
+        <div class="countdown-wrapper">
+            <div class="countdown-item glassmorphism">
+                <div class="countdown-value" id="days">00</div>
+                <div class="countdown-label">DAYS</div>
+            </div>
+            <div class="countdown-item glassmorphism">
+                <div class="countdown-value" id="hours">00</div>
+                <div class="countdown-label">HOURS</div>
+            </div>
+            <div class="countdown-item glassmorphism">
+                <div class="countdown-value" id="minutes">00</div>
+                <div class="countdown-label">MINUTES</div>
+            </div>
+            <div class="countdown-item glassmorphism">
+                <div class="countdown-value" id="seconds">00</div>
+                <div class="countdown-label">SECONDS</div>
+            </div>
+        </div>
+
+        <div class="progress-ring-container">
+            <svg class="progress-ring" width="200" height="200">
+                <circle class="progress-ring-background" stroke="#3d3d3d" stroke-width="8" fill="transparent" r="90" cx="100" cy="100"></circle>
+                <circle class="progress-ring-circle" stroke="#0ff" stroke-width="8" fill="transparent" r="90" cx="100" cy="100" stroke-dasharray="565.48" stroke-dashoffset="565.48" transform="rotate(-90 100 100)"></circle>
+                <text id="progress-percent" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" class="progress-text">100%</text>
+            </svg>
+        </div>
+
+        <div class="times-up-message" id="timesUpMessage">
+            <span class="neon-text">TIME'S UP</span>
+            <canvas id="confetti-canvas"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
